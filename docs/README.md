@@ -4,7 +4,7 @@ The Tron Collection (VCL) is one of [Richèl Bilderbeek's games](https://richelb
 
 The Tron Collection, using the C++ VCL library.
 
-See also [The Tron Collection](https://richelbilderbeek.github.io/TronCollection/).
+See also [The Tron Collection](https://richelbilderbeek.github.io/tron_collection/).
 
 ## Links
 
